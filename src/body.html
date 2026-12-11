@@ -1,0 +1,143 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="star-half"><stop offset=".5" stop-color="#C49A55"/><stop offset=".5" stop-color="#C49A55" stop-opacity="0"/></linearGradient></defs>
+</svg>
+
+<div class="announce">
+  <div class="wrap">
+    <p><b>Preview build</b> · sample menu, prices and reviews</p>
+    <p class="hidden md:block">Free delivery in Lahore on orders over Rs 5,000</p>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="#home" class="logo" aria-label="Golden Crumb Bakery, home">
+      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+        <circle cx="24" cy="24" r="23.5" fill="#782F3A"/>
+        <circle cx="24" cy="24" r="20" fill="none" stroke="#C49A55" stroke-width=".9"/>
+        <path d="M14.5 35 V22.5 A9.5 9.5 0 0 1 33.5 22.5 V35" fill="none" stroke="#C49A55" stroke-width="1.1"/>
+        <text x="24" y="32" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="17" fill="#FFF9F0">G</text>
+        <circle cx="24" cy="10.2" r="1.3" fill="#C49A55"/>
+      </svg>
+      <span class="logo-word"><span class="l1">Golden</span><span class="l2">Crumb Bakery</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#menu" data-nav="menu">Our Menu</a>
+      <a href="#shop" data-nav="shop">Shop</a>
+      <a href="#about" data-nav="about">About Us</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <div class="flex items-center gap-1">
+      <button type="button" class="icon-btn" data-action="open-search" aria-label="Search products"><i data-lucide="search"></i></button>
+      <button type="button" class="icon-btn" data-action="open-wish" aria-label="Open wishlist"><i data-lucide="heart"></i><span class="count" id="wish-count" hidden>0</span></button>
+      <a href="#cart" class="icon-btn" aria-label="Open cart"><i data-lucide="shopping-bag"></i><span class="count" id="cart-count" hidden>0</span></a>
+      <a href="#shop" class="btn btn-primary btn-sm header-cta">Order Now</a>
+      <button type="button" class="icon-btn menu-toggle" data-action="toggle-menu" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+    <div class="wrap">
+      <a class="mlink" href="#home" data-nav="home">Home <i data-lucide="arrow-right"></i></a>
+      <a class="mlink" href="#menu" data-nav="menu">Our Menu <i data-lucide="arrow-right"></i></a>
+      <a class="mlink" href="#shop" data-nav="shop">Shop <i data-lucide="arrow-right"></i></a>
+      <a class="mlink" href="#about" data-nav="about">About Us <i data-lucide="arrow-right"></i></a>
+      <a class="mlink" href="#contact" data-nav="contact">Contact <i data-lucide="arrow-right"></i></a>
+      <a class="mlink" href="#cart" data-nav="cart">Cart <i data-lucide="arrow-right"></i></a>
+      <a href="#shop" class="btn btn-primary mt-5">Order Now</a>
+    </div>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="logo" aria-label="Golden Crumb Bakery, home">
+          <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+            <circle cx="24" cy="24" r="23.5" fill="#782F3A"/>
+            <circle cx="24" cy="24" r="20" fill="none" stroke="#C49A55" stroke-width=".9"/>
+            <path d="M14.5 35 V22.5 A9.5 9.5 0 0 1 33.5 22.5 V35" fill="none" stroke="#C49A55" stroke-width="1.1"/>
+            <text x="24" y="32" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-style="italic" font-size="17" fill="#FFF9F0">G</text>
+            <circle cx="24" cy="10.2" r="1.3" fill="#C49A55"/>
+          </svg>
+          <span class="logo-word"><span class="l1">Golden</span><span class="l2">Crumb Bakery</span></span>
+        </a>
+        <p class="mt-5 text-[.93rem] leading-relaxed max-w-[38ch]">Cakes, breads, pastries and traditional mithai, baked in small batches every morning in Lahore with real butter, fresh cream and whole spices.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a data-wa="footer" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+        </div>
+        <form class="news" id="news-form" novalidate>
+          <label for="news-email" class="block font-semibold text-ivory text-[.95rem]">Fresh bakes in your inbox</label>
+          <p class="text-[.82rem] text-[#BBA68B] mb-3">New flavours, Eid boxes and weekend specials. One email a fortnight.</p>
+          <div class="news-row">
+            <input id="news-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="news-msg">
+            <button type="submit" class="btn btn-gold btn-sm">Subscribe</button>
+          </div>
+          <p class="msg" id="news-msg" role="status"></p>
+        </form>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="foot-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#cart">Cart</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <ul class="foot-links" id="foot-cats"></ul>
+      </div>
+      <div>
+        <h4>Visit &amp; contact</h4>
+        <ul class="grid gap-3 foot-contact" id="foot-contact"></ul>
+        <table class="hours mt-5" aria-label="Opening hours"><tbody id="foot-hours"></tbody></table>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 Golden Crumb Bakery. All prices in PKR.</p>
+      <p>Freshly baked. Made with love.</p>
+    </div>
+  </div>
+</footer>
+
+<div id="search" class="overlay" role="dialog" aria-modal="true" aria-label="Search products" hidden>
+  <div class="scrim" data-action="close-search"></div>
+  <div class="search-panel">
+    <div class="wrap">
+      <form class="search-top" id="search-form" role="search">
+        <div class="search-field">
+          <i data-lucide="search"></i>
+          <input id="site-search" class="input" type="search" placeholder="Search cakes, croissants, rasmalai…" autocomplete="off" aria-label="Search products">
+        </div>
+        <button type="button" class="icon-btn" data-action="close-search" aria-label="Close search"><i data-lucide="x"></i></button>
+      </form>
+      <div id="search-results"></div>
+    </div>
+  </div>
+</div>
+
+<div id="wish" class="overlay" hidden>
+  <div class="scrim" data-action="close-wish"></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="wish-title">
+    <div class="drawer-head">
+      <h2 id="wish-title">Your wishlist</h2>
+      <button type="button" class="icon-btn" data-action="close-wish" aria-label="Close wishlist"><i data-lucide="x"></i></button>
+    </div>
+    <div class="drawer-body" id="wish-body"></div>
+  </aside>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<a class="wa-fab" data-wa="fab" href="#" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+  <span class="dot"><i data-lucide="message-circle"></i></span><span class="lbl">Order on WhatsApp</span>
+</a>
